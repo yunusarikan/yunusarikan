@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0891B2&height=200&section=header&text=Yunus%20Ziya%20Arikan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40" alt="Yunus Ziya Arikan"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=480&lines=Junior+Software+Developer;Learning+DevOps;C%23+%7C+.NET+%7C+Java+%7C+Python" alt="Junior Software Developer | Learning DevOps"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=480&lines=Software+Developer;Learning+DevOps;C%23+%7C+.NET+%7C+Java+%7C+Python" alt=" Software Developer | Learning DevOps"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yunus-ziya-arikan-bb1985223/)
 [![Email](https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:yunusziya_arikan@hotmail.com)
